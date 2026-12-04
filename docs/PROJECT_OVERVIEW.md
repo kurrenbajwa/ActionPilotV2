@@ -1,0 +1,2 @@
+# AI Agent Project — ActionPilot V2
+Problem: routine student tasks require switching among tools. Solution: a natural-language planner connected to a deterministic executor. Domains: SQLite task management, file operations, arithmetic and external weather API. Interface: Streamlit console, JSON review, execution results and workspace dashboard. Safety: strict schemas, path restrictions, no overwrites, explicit deletion confirmation, isolated temporary storage and audit logging. See README for deployment and limitations.

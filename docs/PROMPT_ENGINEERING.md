@@ -1,0 +1,2 @@
+# Prompt engineering
+The system prompt assigns the model a planner role, supplies an action allowlist and argument types, constrains output to JSON, limits plans to five actions, and tells the model to ask for clarification rather than invent IDs. A few-shot example demonstrates a multi-action request. Existing task IDs are supplied as context. JSON mode and a low temperature help consistency but are not security boundaries; independent Python validation and user approval enforce the execution contract. See actionpilot/agent.py for the actual prompt.
